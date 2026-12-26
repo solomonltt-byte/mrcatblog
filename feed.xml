@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小猫先生的博客</title>
+    <link>https://mrcatblog.cv/</link>
+    <atom:link href="https://mrcatblog.cv/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>慢一点，像猫一样经过人间。生活随笔、长文与碎碎念。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 26 Dec 2026 12:12:52 GMT</lastBuildDate>
+    <item>
+      <title>窗台上的一整个下午</title>
+      <link>https://mrcatblog.cv/#/post/window-afternoon</link>
+      <guid isPermaLink="true">https://mrcatblog.cv/#/post/window-afternoon</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>日常</category>
+      <description>阳光从拱形窗口斜进来，先落在书脊上，再慢慢挪到猫的尾巴尖。什么也没做成的一个下午，却好像被好好地收起来了。</description>
+    </item>
+    <item>
+      <title>关于命名这件事</title>
+      <link>https://mrcatblog.cv/#/post/naming-things</link>
+      <guid isPermaLink="true">https://mrcatblog.cv/#/post/naming-things</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>随笔</category>
+      <description>给一个地方起名字，等于替它许下一个脾气。域名敲定的那一刻，屋檐就有了，剩下的只是慢慢往里放东西。</description>
+    </item>
+    <item>
+      <title>下雨天适合整理旧文件夹</title>
+      <link>https://mrcatblog.cv/#/post/rainy-folder</link>
+      <guid isPermaLink="true">https://mrcatblog.cv/#/post/rainy-folder</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>生活</category>
+      <description>下了一整天的雨，索性把电脑里积了三年的文件夹打开。删掉的是文件，翻出来的却是一段段当时没说出口的心情。</description>
+    </item>
+    <item>
+      <title>走路去菜市场</title>
+      <link>https://mrcatblog.cv/#/post/walking-market</link>
+      <guid isPermaLink="true">https://mrcatblog.cv/#/post/walking-market</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>城市</category>
+      <description>不赶时间的时候，两条街之外的菜市场比任何景点都好看：水声、吆喝、塑料袋的窸窣，还有一个城市最诚实的早晨。</description>
+    </item>
+    <item>
+      <title>深夜的灯与一杯温水</title>
+      <link>https://mrcatblog.cv/#/post/night-lamp</link>
+      <guid isPermaLink="true">https://mrcatblog.cv/#/post/night-lamp</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <category>独处</category>
+      <description>十二点以后，整栋楼慢慢熄了灯。留一盏小台灯，倒一杯温水，这是一天里最不用对谁交代的时间。</description>
+    </item>
+    <item>
+      <title>给日子留一点空白</title>
+      <link>https://mrcatblog.cv/#/post/blank-space</link>
+      <guid isPermaLink="true">https://mrcatblog.cv/#/post/blank-space</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <category>随笔</category>
+      <description>页面上不写满，字才有呼吸；日程里不塞满，日子才有余地。慢不是少做，是留得出神的空间。</description>
+    </item>
+  </channel>
+</rss>
